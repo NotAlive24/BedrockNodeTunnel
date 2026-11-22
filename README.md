@@ -1,4 +1,4 @@
-# Bedrock Node Tunnel — v2.0.0
+# Bedrock Node Tunnel — v2.0.0 (Discontinued)
 
 **Bedrock Node Tunnel** is an open-source client for hosting a vanilla Minecraft Bedrock Dedicated Server behind CGNAT or restrictive routers. It forwards Bedrock TCP and UDP traffic through the Bedrock Node Tunnel relay, with the Raw UDP Fast-Lane and a Yamux fallback.
 
